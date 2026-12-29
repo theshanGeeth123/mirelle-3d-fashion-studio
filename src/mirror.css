@@ -1,0 +1,432 @@
+@media (min-width: 1200px) {
+  .atelier {
+    --ins: 380px;
+  }
+  .grid.portraits {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px 10px;
+  }
+  .grid.portraits .pic {
+    height: auto;
+    aspect-ratio: 0.92;
+  }
+}
+.wordmark em {
+  white-space: nowrap;
+  letter-spacing: 2.8px;
+  font-size: 9px;
+}
+.well,
+.suggest {
+  padding: 13px 14px;
+  background: var(--base);
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  margin: 12px 0;
+}
+.insHead h1 {
+  letter-spacing: -0.6px;
+}
+.identity .primary.create {
+  margin: 11px 0 4px;
+  justify-content: flex-start;
+  padding-inline: 17px;
+}
+.create svg:last-child {
+  margin-left: auto;
+}
+.row2,
+.entry,
+.mini,
+.sample,
+.pills,
+.tick {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.row2,
+.entry {
+  justify-content: space-between;
+  font-size: 11px;
+  margin-block: 12px;
+}
+.entry {
+  border-bottom: 1px solid var(--line);
+  margin: 0;
+  padding: 10px 3px;
+}
+.entry img {
+  width: 38px;
+  aspect-ratio: 0.9;
+  object-fit: cover;
+  border-radius: 4px;
+}
+.row2 button,
+.entry button,
+.next {
+  color: var(--wine);
+  font-weight: 750;
+  min-height: 29px;
+}
+.row2 svg.lucide,
+.pills svg.lucide,
+.mrow svg.lucide {
+  width: 14px;
+  height: 14px;
+}
+.field {
+  padding: 10px 11px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  width: 100%;
+  min-width: 0;
+  border-radius: 7px;
+  color: var(--ink);
+  margin: 6px 0 8px;
+  font-size: 12px;
+}
+.pills {
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-block: 9px;
+}
+.pills button,
+.miniPrimary {
+  flex: 1 0 auto;
+  min-height: 32px;
+  border-radius: 7px;
+  border: 1px solid var(--line);
+  font-size: 11px;
+  font-weight: 660;
+  padding: 7px 9px;
+  gap: 5px;
+}
+.pills button:hover,
+.pills .sel,
+.next,
+.mrow.current {
+  color: var(--wine);
+  background: var(--soft);
+  border-color: var(--wine);
+}
+.miniPrimary {
+  background: var(--solid);
+  color: #fff;
+  padding-inline: 16px;
+}
+:is(.privacy, .well, .stylist, .guideFigure, .mirrorTools, .reference, .bodySetup, .closet) p {
+  font-size: 11.5px;
+  line-height: 1.62;
+  color: var(--muted);
+  margin: 9px 0 12px;
+}
+:is(.privacy, .well, .stylist, .guideFigure, .mirrorTools, .reference, .bodySetup, .closet) .wide {
+  margin: 6px 0;
+}
+:is(.privacy, .stylist, .reference, .bodySetup, .closet) summary:after {
+  content: '+';
+  color: var(--wine);
+  font-weight: 500;
+  font-size: 17px;
+}
+:is(.privacy, .stylist details, .reference, .bodySetup details, .closet)[open] > summary:after {
+  content: '−';
+}
+.bodySetup .sculpt summary:after {
+  display: none;
+}
+.reference,
+.privacy,
+.closet {
+  margin-bottom: 14px;
+}
+.closet summary {
+  padding-top: 8px;
+}
+.splitFields,
+.ticks,
+.anglePair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 5px 10px;
+  margin: 10px 0;
+}
+.splitFields label,
+.mirrorTools label {
+  font-size: 11px;
+  color: var(--muted);
+  font-weight: 650;
+}
+.tick {
+  cursor: pointer;
+  line-height: 1.45;
+  font-size: 11.5px;
+  min-height: 30px;
+}
+.tick input {
+  width: 15px;
+  height: 15px;
+  flex: none;
+  margin: 0;
+}
+.facestrip {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 4px;
+}
+.facestrip img,
+.anglePair img {
+  width: 100%;
+  display: block;
+  border-radius: 7px;
+}
+.facestrip button.sel {
+  outline: 2px solid var(--wine);
+  border-radius: 7px;
+}
+.sample img {
+  width: 34%;
+  border-radius: 7px;
+}
+.sample input {
+  display: block;
+  min-height: 33px;
+  margin-top: 7px;
+}
+.refBox,
+.bodyguide {
+  position: relative;
+  margin: 10px auto;
+  overflow: hidden;
+  border-radius: 9px;
+}
+.refBox canvas,
+.refBox svg {
+  display: block;
+  width: 100%;
+}
+.refBox svg {
+  position: absolute;
+  inset: 0;
+  touch-action: none;
+}
+.refBox circle {
+  cursor: move;
+}
+.bodyguide {
+  max-width: 210px;
+}
+.bodyguide img {
+  display: block;
+  width: 100%;
+}
+.bodyguide i {
+  position: absolute;
+  width: 100%;
+  border-bottom: 2px dashed #efb654;
+  left: 0;
+}
+.bodyguide span {
+  position: absolute;
+  background: var(--paper);
+  left: 0;
+  padding: 4px;
+  font-size: 11px;
+}
+.mini {
+  font-size: 11px;
+  margin: 10px 0;
+  white-space: nowrap;
+  justify-content: space-between;
+}
+.mini input {
+  width: 60%;
+}
+.measure {
+  margin: 11px 0;
+}
+.mrow {
+  display: grid;
+  align-items: center;
+  gap: 3px;
+  grid-template-columns: 1.65fr 1fr 1fr 0.86fr 24px;
+  border-bottom: 1px solid var(--line);
+  min-height: 37px;
+  text-align: center;
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+.mrow:first-child {
+  min-height: 28px;
+  color: var(--muted);
+  font-size: 10px;
+}
+.mrow button:first-child {
+  justify-content: start;
+  padding-left: 3px;
+  min-height: 31px;
+}
+.mrow input {
+  text-align: center;
+  font-weight: 730;
+  background: var(--chip);
+  border-radius: 6px;
+  padding: 5px 1px;
+}
+.mrow .warn,
+.bodySetup p.warn {
+  color: var(--wine);
+}
+.guideFigure {
+  display: grid;
+  grid-template-columns: 65px 1fr;
+  gap: 12px;
+  align-items: center;
+}
+.guideFigure svg {
+  width: 65px;
+}
+fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+fieldset:disabled {
+  opacity: 0.52;
+  pointer-events: none;
+}
+.handleSwitch {
+  display: flex;
+  position: absolute;
+  top: 78px;
+  left: 24px;
+  gap: 6px;
+  flex-wrap: wrap;
+  max-width: 140px;
+}
+.handleSwitch button {
+  font-size: 11px;
+}
+.ghost {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: calc(100% - 42px);
+  opacity: 0.24;
+  pointer-events: none;
+  filter: grayscale(1) contrast(1.65) drop-shadow(1px 1px 1px #71253b);
+}
+.dotHandle {
+  position: absolute;
+  width: 17px;
+  height: 17px;
+  margin: -8px;
+  border: 2px solid #fff;
+  background: #71253bb0;
+  border-radius: 50%;
+  touch-action: none;
+  cursor: ew-resize;
+  box-shadow: 0 0 0 5px #ffffff41;
+}
+.dotHandle:hover:after,
+.dotHandle:focus-visible:after {
+  content: attr(title);
+  position: absolute;
+  bottom: 22px;
+  background: var(--paper);
+  padding: 5px 8px;
+  border-radius: 5px;
+  font-size: 11px;
+  color: var(--ink);
+}
+.divide.wipe {
+  position: absolute;
+  cursor: ew-resize;
+  width: 18px;
+  background: linear-gradient(90deg, transparent 45%, #fff 46% 54%, transparent 55%);
+  margin-left: -9px;
+  touch-action: none;
+  z-index: 1;
+  pointer-events: auto;
+}
+.wipe b {
+  position: absolute;
+  top: 48%;
+  left: -8px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 7px #28141b22;
+  width: 34px;
+  height: 34px;
+  text-align: center;
+  line-height: 32px;
+  font-size: 17px;
+}
+.result {
+  display: grid;
+  grid-template-columns: 39% 1fr;
+  gap: 12px;
+  align-items: center;
+  font-size: 11px;
+}
+.result h2 {
+  font: 600 26px/1 var(--serif);
+  margin: 0 0 8px;
+}
+.result .shot {
+  width: 100%;
+  min-height: 165px;
+  background: var(--chip);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.shot img {
+  width: 100%;
+  object-fit: cover;
+}
+.suggest .pills button {
+  font-size: 10px;
+}
+.mirrorTools {
+  margin-bottom: 16px;
+}
+@media (max-width: 760px) and (orientation: portrait) {
+  nav > button {
+    font-size: 8.5px;
+    white-space: normal;
+    line-height: 1.05;
+  }
+  nav > button span {
+    overflow-wrap: normal;
+  }
+  .wordmark em {
+    font-size: 7px;
+  }
+  .handleSwitch {
+    top: 56px;
+    left: 10px;
+    max-width: 90px;
+  }
+  .handleSwitch button {
+    padding-inline: 8px;
+    font-size: 9px;
+  }
+  .grid.portraits .pic {
+    aspect-ratio: 1/1;
+    height: auto;
+  }
+  .stage .compareNames {
+    top: 17%;
+  }
+  .mrow {
+    font-size: 10.5px;
+  }
+}
+@media (max-height: 780px) and (min-width: 761px) {
+  nav > button {
+    min-height: 51px;
+  }
+}

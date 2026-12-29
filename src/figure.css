@@ -1,0 +1,203 @@
+.bodySetup .shapeHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 12px 0 10px;
+}
+.shapeStudio h2 {
+  margin: 0;
+  font:
+    600 23px/1.1 'Cormorant Garamond',
+    serif;
+  letter-spacing: -0.02em;
+}
+.shapeHead button,
+.shapeHead > span,
+.shapeBlend {
+  font-size: 11px;
+  font-weight: 720;
+  color: var(--wine);
+}
+.shapeHead button svg.lucide {
+  width: 13px;
+  height: 13px;
+}
+.formTiles {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 7px;
+}
+.formTiles button {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--paper);
+  transition:
+    box-shadow 0.16s,
+    border-color 0.16s;
+}
+.formTiles img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1/1.13;
+  object-fit: cover;
+  object-position: center;
+  background: var(--base);
+}
+.formTiles span {
+  display: block;
+  font-size: clamp(9px, 0.75vw, 11px);
+  font-weight: 720;
+  padding: 6px 0 7px;
+  white-space: nowrap;
+}
+.formTiles button[aria-pressed='true'] {
+  background: var(--solid);
+  color: white;
+  border-color: var(--solid);
+  box-shadow: 0 0 0 1px var(--solid);
+}
+.formTiles button:hover {
+  border-color: var(--wine);
+}
+.formTiles svg.lucide {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  box-sizing: border-box;
+  width: 15px;
+  height: 15px;
+  background: var(--solid);
+  color: white;
+  padding: 2px;
+  border-radius: 50%;
+  stroke-width: 2.5;
+}
+.shapeBlend {
+  display: grid;
+  grid-template-columns: auto 1fr 36px;
+  gap: 10px;
+  align-items: center;
+  min-height: 30px;
+  margin-top: 7px;
+}
+.shapeBlend output {
+  text-align: right;
+}
+.fitStrip {
+  margin: 13px 0 6px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr) auto;
+  align-items: center;
+  background: var(--soft);
+  border-radius: 10px;
+  padding: 10px 10px 10px 0;
+}
+.fitStrip div {
+  display: grid;
+  justify-content: center;
+  gap: 3px;
+  text-align: center;
+  border-right: 1px solid var(--line);
+}
+.fitStrip small {
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  color: var(--muted);
+  font-weight: 760;
+}
+.fitStrip output {
+  font-size: 16px;
+  font-weight: 680;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+.fitStrip button {
+  font-size: 11px;
+  font-weight: 760;
+  color: var(--wine);
+  min-width: 34px;
+  padding: 6px;
+  margin-left: 8px;
+  border-radius: 7px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+.shapeAngles {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 6px 0 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.shapeAngles button {
+  padding: 8px 0;
+  font-size: 11px;
+  font-weight: 680;
+  color: var(--wine);
+}
+.shapeAngles button + button {
+  border-left: 1px solid var(--line);
+}
+.shapeAngles button:hover,
+.fitStrip button:hover,
+.shapeHead button:hover {
+  color: var(--ink);
+  background: var(--base);
+}
+.shapeStudio .slider {
+  margin: 9px 0;
+  row-gap: 1px;
+}
+.shapeDetails {
+  border-top: 1px solid var(--line);
+}
+.shapeDetails summary {
+  font-size: 13px;
+  padding: 13px 0;
+}
+.bodySetup > .pills:first-child {
+  display: grid;
+  grid-template-columns: repeat(4, max-content);
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 2px;
+}
+.bodySetup > .pills:first-child button {
+  padding: 7px 6px;
+  font-size: 10.5px;
+}
+.bodySetup {
+  container-type: inline-size;
+}
+@container (max-width:318px) {
+  .bodySetup > .pills:first-child {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px;
+  }
+  .bodySetup > .row2 {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+  .formTiles {
+    gap: 4px;
+  }
+  .formTiles span {
+    font-size: 9px;
+    letter-spacing: -0.02em;
+  }
+  .shapeStudio h2 {
+    font-size: 21px;
+  }
+}
+@container (max-width:259px) {
+  .formTiles {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

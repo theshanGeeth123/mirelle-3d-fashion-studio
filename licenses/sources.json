@@ -1,0 +1,708 @@
+{
+  "afro01.webp": {
+    "sourceId": "afro01",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "http://www.makehumancommunity.org",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "blazer.glb": {
+    "sourceId": "toigo_female_suit",
+    "author": "MargaretToigo",
+    "license": "CC0-1.0",
+    "collection": "suits01",
+    "source": "http://www.makehumancommunity.org/node/1324",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/suits01.html"
+  },
+  "blouse.glb": {
+    "sourceId": "toigo_camisole_top",
+    "author": "MargaretToigo",
+    "license": "CC0-1.0",
+    "collection": "shirts01",
+    "source": "http://www.makehumancommunity.org/node/1726",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/shirts01.html"
+  },
+  "blue.webp": {
+    "sourceId": "eyes/materials/blue_eye.png",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "bob.glb": {
+    "sourceId": "bob01",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "http://www.makehumancommunity.org",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "bob01.webp": {
+    "sourceId": "bob01",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "http://www.makehumancommunity.org",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "boot.glb": {
+    "sourceId": "toigo_stiletto_booties",
+    "author": "MargaretToigo",
+    "license": "CC0-1.0",
+    "collection": "shoes01",
+    "source": "http://www.makehumancommunity.org/node/1694",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/shoes01.html"
+  },
+  "braid01.webp": {
+    "sourceId": "braid01",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "http://www.makehumancommunity.org",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "braids.glb": {
+    "sourceId": "braid01",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "http://www.makehumancommunity.org",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "brow.glb": {
+    "sourceId": "eyebrow003",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "http://www.makehumancommunity.org",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "brow.webp": {
+    "sourceId": "eyebrow003",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "http://www.makehumancommunity.org",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "brown.webp": {
+    "sourceId": "eyes/materials/brown_eye.png",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "brownlight.webp": {
+    "sourceId": "eyes/materials/brownlight_eye.png",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "bun.glb": {
+    "sourceId": "ponytail01",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "http://www.makehumancommunity.org",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "coat.glb": {
+    "sourceId": "toigo_female_suit_2",
+    "author": "MargaretToigo",
+    "license": "CC0-1.0",
+    "collection": "suits01",
+    "source": "http://www.makehumancommunity.org/node/1739",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/suits01.html"
+  },
+  "coils.glb": {
+    "sourceId": "afro01",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "http://www.makehumancommunity.org",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "curls.glb": {
+    "sourceId": "cortu_strawberry_cloud_hair",
+    "author": "Cortu",
+    "license": "CC0-1.0",
+    "collection": "hair01",
+    "source": "http://www.makehumancommunity.org/node/2808",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/hair01.html"
+  },
+  "curls.webp": {
+    "sourceId": "cortu_strawberry_cloud_hair",
+    "author": "Cortu",
+    "license": "CC0-1.0",
+    "collection": "hair01",
+    "source": "http://www.makehumancommunity.org/node/2808",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/hair01.html"
+  },
+  "day.glb": {
+    "sourceId": "toigo_camisole_dress_with_full_skirt",
+    "author": "MargaretToigo",
+    "license": "CC0-1.0",
+    "collection": "dress01",
+    "source": "http://www.makehumancommunity.org/node/1730",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/dress01.html"
+  },
+  "denim.glb": {
+    "sourceId": "cortu_jeans_shorts",
+    "author": "Cortu",
+    "license": "CC0-1.0",
+    "collection": "pants01",
+    "source": "http://www.makehumancommunity.org/node/2800",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/pants01.html"
+  },
+  "double.glb": {
+    "sourceId": "toigo_female_double-breasted_suit",
+    "author": "MargaretToigo",
+    "license": "CC0-1.0",
+    "collection": "suits01",
+    "source": "http://www.makehumancommunity.org/node/1742",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/suits01.html"
+  },
+  "eyes.glb": {
+    "sourceId": "high-poly",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "http://www.makehumancommunity.org",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "flats.glb": {
+    "sourceId": "toigo_ballet_flats",
+    "author": "MargaretToigo",
+    "license": "CC0-1.0",
+    "collection": "shoes01",
+    "source": "http://www.makehumancommunity.org/node/1734",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/shoes01.html"
+  },
+  "form.glb": {
+    "sourceId": "hm08",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "MakeHuman asset collection",
+    "source": "https://github.com/makehumancommunity/makehuman/tree/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/makehuman/data",
+    "packPage": "https://github.com/makehumancommunity/makehuman/tree/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/makehuman/data"
+  },
+  "fringe.glb": {
+    "sourceId": "toigo_curled_under_bob_with_bangs",
+    "author": "MargaretToigo",
+    "license": "CC0-1.0",
+    "collection": "hair01",
+    "source": "http://www.makehumancommunity.org/node/1689",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/hair01.html"
+  },
+  "fringe.webp": {
+    "sourceId": "toigo_curled_under_bob_with_bangs",
+    "author": "MargaretToigo",
+    "license": "CC0-1.0",
+    "collection": "hair01",
+    "source": "http://www.makehumancommunity.org/node/1689",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/hair01.html"
+  },
+  "gold.webp": {
+    "sourceId": "toigo_light_skin_with_natural_makeup",
+    "author": "MargaretToigo",
+    "license": "CC0-1.0",
+    "collection": "skins01",
+    "source": "http://www.makehumancommunity.org/node/1125",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/skins01.html"
+  },
+  "gown.glb": {
+    "sourceId": "toigo_strapless_ruffle_top_dress",
+    "author": "MargaretToigo",
+    "license": "CC0-1.0",
+    "collection": "dress01",
+    "source": "http://www.makehumancommunity.org/node/1705",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/dress01.html"
+  },
+  "green.webp": {
+    "sourceId": "eyes/materials/green_eye.png",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "grey.webp": {
+    "sourceId": "eyes/materials/grey_eye.png",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "halter.glb": {
+    "sourceId": "toigo_turtleneck_halter_top",
+    "author": "MargaretToigo",
+    "license": "CC0-1.0",
+    "collection": "shirts01",
+    "source": "http://www.makehumancommunity.org/node/1642",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/shirts01.html"
+  },
+  "honey.webp": {
+    "sourceId": "young_asian_female",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "http://www.makehumancommunity.org",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "ivory.webp": {
+    "sourceId": "young_caucasian_female",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "http://www.makehumancommunity.org",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "knit.glb": {
+    "sourceId": "toigo_fisherman_sweater",
+    "author": "MargaretToigo",
+    "license": "CC0-1.0",
+    "collection": "shirts01",
+    "source": "http://www.makehumancommunity.org/node/1187",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/shirts01.html"
+  },
+  "lash.glb": {
+    "sourceId": "eyelashes02",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "http://www.makehumancommunity.org",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "lash.webp": {
+    "sourceId": "eyelashes02",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "http://www.makehumancommunity.org",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "long01.webp": {
+    "sourceId": "long01",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "http://www.makehumancommunity.org",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "maxi.glb": {
+    "sourceId": "toigo_halter_dress_with_fluted_skirt",
+    "author": "MargaretToigo",
+    "license": "CC0-1.0",
+    "collection": "dress01",
+    "source": "http://www.makehumancommunity.org/node/1855",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/dress01.html"
+  },
+  "midi.glb": {
+    "sourceId": "toigo_halter_dress_midi",
+    "author": "MargaretToigo",
+    "license": "CC0-1.0",
+    "collection": "dress01",
+    "source": "http://www.makehumancommunity.org/node/1854",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/dress01.html"
+  },
+  "pants.glb": {
+    "sourceId": "toigo_wool_pants",
+    "author": "MargaretToigo",
+    "license": "CC0-1.0",
+    "collection": "pants01",
+    "source": "http://www.makehumancommunity.org/node/1194",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/pants01.html"
+  },
+  "pony.glb": {
+    "sourceId": "ponytail01",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "http://www.makehumancommunity.org",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "ponytail01.webp": {
+    "sourceId": "ponytail01",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "http://www.makehumancommunity.org",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "rose.webp": {
+    "sourceId": "young_caucasian_female2",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "http://www.makehumancommunity.org",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "sheath.glb": {
+    "sourceId": "toigo_shift_dress",
+    "author": "MargaretToigo",
+    "license": "CC0-1.0",
+    "collection": "dress01",
+    "source": "http://www.makehumancommunity.org/node/1724",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/dress01.html"
+  },
+  "sienna.webp": {
+    "sourceId": "young_african_female",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "http://www.makehumancommunity.org",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "skirt.glb": {
+    "sourceId": "toigo_long_full_skirt",
+    "author": "MargaretToigo",
+    "license": "CC0-1.0",
+    "collection": "skirts01",
+    "source": "http://www.makehumancommunity.org/node/1727",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/skirts01.html"
+  },
+  "straight.glb": {
+    "sourceId": "long01",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "http://www.makehumancommunity.org",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "tee.glb": {
+    "sourceId": "toigo_basic_tucked_t-shirt",
+    "author": "MargaretToigo",
+    "license": "CC0-1.0",
+    "collection": "shirts01",
+    "source": "http://www.makehumancommunity.org/node/1203",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/shirts01.html"
+  },
+  "tier.glb": {
+    "sourceId": "toigo_tiered_skirt",
+    "author": "MargaretToigo",
+    "license": "CC0-1.0",
+    "collection": "skirts01",
+    "source": "http://www.makehumancommunity.org/node/1641",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/skirts01.html"
+  },
+  "train.webp": {
+    "sourceId": "shoes05",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "http://www.makehumancommunity.org",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "trainers.glb": {
+    "sourceId": "shoes05",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "http://www.makehumancommunity.org",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "waves.glb": {
+    "sourceId": "long01",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "http://www.makehumancommunity.org",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "wrap.glb": {
+    "sourceId": "toigo_keyhole_neck_dress",
+    "author": "MargaretToigo",
+    "license": "CC0-1.0",
+    "collection": "dress01",
+    "source": "http://www.makehumancommunity.org/node/1613",
+    "packPage": "https://static.makehumancommunity.org/assets/assetpacks/dress01.html"
+  },
+  "portraits.webp": {
+    "sourceId": "maison-faces",
+    "author": "MIRÉLLE project, generated with OpenAI image generation",
+    "license": "Project-original",
+    "collection": "Six fictional adult identities",
+    "source": "Generated for this project"
+  },
+  "foundation.glb": {
+    "sourceId": "hm08",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "MakeHuman asset collection",
+    "source": "https://github.com/makehumancommunity/makehuman/tree/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/makehuman/data",
+    "packPage": "https://github.com/makehumancommunity/makehuman/tree/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/makehuman/data",
+    "modification": "Fitted garment panels with independent textile UVs, no skin maps."
+  },
+  "crew.glb": {
+    "sourceId": "male_casualsuit04",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "field.glb": {
+    "sourceId": "male_casualsuit05",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "oxford.glb": {
+    "sourceId": "male_casualsuit03",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "short04.webp": {
+    "sourceId": "short04",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "laceup.glb": {
+    "sourceId": "shoes01",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "lowcourt.glb": {
+    "sourceId": "shoes06",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "tailshort.glb": {
+    "sourceId": "toigo_male_double-breasted_suit",
+    "author": "MargaretToigo",
+    "license": "CC0-1.0",
+    "collection": "suits01",
+    "source": "https://static.makehumancommunity.org/assets/assetpacks/suits01.html"
+  },
+  "short02.glb": {
+    "sourceId": "short02",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "short02.webp": {
+    "sourceId": "short02",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "jeans.glb": {
+    "sourceId": "male_casualsuit02",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "navy.glb": {
+    "sourceId": "toigo_male_double-breasted_suit",
+    "author": "MargaretToigo",
+    "license": "CC0-1.0",
+    "collection": "suits01",
+    "source": "https://static.makehumancommunity.org/assets/assetpacks/suits01.html"
+  },
+  "polo.glb": {
+    "sourceId": "namuhekam_male_polo_shirt",
+    "author": "Namuhekam",
+    "license": "CC0-1.0",
+    "collection": "shirts01",
+    "source": "https://static.makehumancommunity.org/assets/assetpacks/shirts01.html"
+  },
+  "short04.glb": {
+    "sourceId": "short04",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "short01.glb": {
+    "sourceId": "short01",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "chinos.glb": {
+    "sourceId": "toigo_wool_pants",
+    "author": "MargaretToigo",
+    "license": "CC0-1.0",
+    "collection": "pants01",
+    "source": "https://static.makehumancommunity.org/assets/assetpacks/pants01.html"
+  },
+  "overshirt.glb": {
+    "sourceId": "male_casualsuit05",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "linen.glb": {
+    "sourceId": "male_casualsuit03",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "loafers.glb": {
+    "sourceId": "shoes04",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "short01.webp": {
+    "sourceId": "short01",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "pleat.glb": {
+    "sourceId": "toigo_male_double-breasted_suit",
+    "author": "MargaretToigo",
+    "license": "CC0-1.0",
+    "collection": "suits01",
+    "source": "https://static.makehumancommunity.org/assets/assetpacks/suits01.html"
+  },
+  "hood.glb": {
+    "sourceId": "male_casualsuit02",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "sarong.glb": {
+    "sourceId": "toigo_long_full_skirt",
+    "author": "MargaretToigo",
+    "license": "CC0-1.0",
+    "collection": "skirts01",
+    "source": "https://static.makehumancommunity.org/assets/assetpacks/skirts01.html"
+  },
+  "sportshort.glb": {
+    "sourceId": "male_casualsuit02",
+    "author": "MakeHuman team",
+    "license": "CC0-1.0",
+    "collection": "makehuman_system_assets",
+    "source": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  },
+  "cinnamon.webp": {
+    "sourceId": "maison-cinnamon",
+    "author": "MIRÉLLE project, generated with OpenAI image generation",
+    "license": "Project-original",
+    "collection": "Cinnamon · Maison 9.0 · six new fictional adult Sri Lankan characters",
+    "source": "Generated for this project"
+  },
+  "jasmine.webp": {
+    "sourceId": "maison-jasmine",
+    "author": "MIRÉLLE project, generated with OpenAI image generation",
+    "license": "Project-original",
+    "collection": "Jasmine · Maison 9.0 · six new fictional adult Sri Lankan characters",
+    "source": "Generated for this project"
+  },
+  "araliya.webp": {
+    "sourceId": "maison-araliya",
+    "author": "MIRÉLLE project, generated with OpenAI image generation",
+    "license": "Project-original",
+    "collection": "Araliya · Maison 9.0 · six new fictional adult Sri Lankan characters",
+    "source": "Generated for this project"
+  },
+  "nelum.webp": {
+    "sourceId": "maison-nelum",
+    "author": "MIRÉLLE project, generated with OpenAI image generation",
+    "license": "Project-original",
+    "collection": "Nelum · Maison 9.0 · six new fictional adult Sri Lankan characters",
+    "source": "Generated for this project"
+  },
+  "lotus.webp": {
+    "sourceId": "maison-lotus",
+    "author": "MIRÉLLE project, generated with OpenAI image generation",
+    "license": "Project-original",
+    "collection": "Lotus · Maison 9.0 · six new fictional adult Sri Lankan characters",
+    "source": "Generated for this project"
+  },
+  "ceylon.webp": {
+    "sourceId": "maison-ceylon",
+    "author": "MIRÉLLE project, generated with OpenAI image generation",
+    "license": "Project-original",
+    "collection": "Ceylon · Maison 9.0 · six new fictional adult Sri Lankan characters",
+    "source": "Generated for this project"
+  },
+  "manel.webp": {
+    "sourceId": "maison-manel",
+    "author": "MIRÉLLE project, generated with OpenAI image generation",
+    "license": "Project-original",
+    "collection": "Manel · Maison 12.0 · six fictional adult Sri Lankan portraits",
+    "source": "Generated for this project"
+  },
+  "olu.webp": {
+    "sourceId": "maison-olu",
+    "author": "MIRÉLLE project, generated with OpenAI image generation",
+    "license": "Project-original",
+    "collection": "Olu · Maison 12.0 · six fictional adult Sri Lankan portraits",
+    "source": "Generated for this project"
+  },
+  "sepalika.webp": {
+    "sourceId": "maison-sepalika",
+    "author": "MIRÉLLE project, generated with OpenAI image generation",
+    "license": "Project-original",
+    "collection": "Sepalika · Maison 12.0 · six fictional adult Sri Lankan portraits",
+    "source": "Generated for this project"
+  },
+  "nilosa.webp": {
+    "sourceId": "maison-nilosa",
+    "author": "MIRÉLLE project, generated with OpenAI image generation",
+    "license": "Project-original",
+    "collection": "Nilosa · Maison 13.0 · six fictional adult Sri Lankan portraits",
+    "source": "Generated for this project"
+  },
+  "nelia.webp": {
+    "sourceId": "maison-nelia",
+    "author": "MIRÉLLE project, generated with OpenAI image generation",
+    "license": "Project-original",
+    "collection": "Nelia · Maison 14.0 · six fictional adult Sri Lankan portraits",
+    "source": "Generated for this project"
+  },
+  "sayura.webp": {
+    "sourceId": "maison-sayura",
+    "author": "MIRÉLLE project, generated with OpenAI image generation",
+    "license": "Project-original",
+    "collection": "Sayura · Maison 14.0 · six fictional adult Sri Lankan portraits",
+    "source": "Generated for this project"
+  },
+  "suhana.webp": {
+    "sourceId": "maison-suhana",
+    "author": "MIRÉLLE project, generated with OpenAI image generation",
+    "license": "Project-original",
+    "collection": "Suhana · Maison 14.0 · six fictional adult Sri Lankan portraits",
+    "source": "Generated for this project"
+  },
+  "malini.webp": {
+    "sourceId": "maison-malini",
+    "author": "MIRÉLLE project, generated with OpenAI image generation",
+    "license": "Project-original",
+    "collection": "Malini · Maison 16.0 · six fictional adult Sri Lankan portraits",
+    "source": "Generated for this project"
+  },
+  "sereni.webp": {
+    "sourceId": "maison-sereni",
+    "author": "MIRÉLLE project, generated with OpenAI image generation",
+    "license": "Project-original",
+    "collection": "Sereni · Maison 23.0 · six fictional adult Sri Lankan portraits",
+    "source": "Generated for this project"
+  }
+}

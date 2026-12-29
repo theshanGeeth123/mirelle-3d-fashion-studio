@@ -1,0 +1,388 @@
+.atelier header .coutureGo,
+.seven .enterCut,
+.stitchGo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--wine);
+  font-size: 12px;
+  font-weight: 750;
+  white-space: nowrap;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--soft);
+  padding: 10px 13px;
+  min-height: 38px;
+}
+.atelier header .coutureGo {
+  margin-left: 12px;
+  flex-shrink: 0;
+}
+.seven .enterCut {
+  grid-column: 1/-1;
+  width: 100%;
+  min-height: 35px;
+  padding: 7px 12px;
+}
+.seven .enterCut svg:last-child,
+.stitchGo svg:last-child {
+  margin-left: auto;
+  transform: rotate(-90deg);
+}
+.atelier header .coutureGo:hover,
+.seven .enterCut:hover,
+.stitchGo:hover {
+  background: var(--solid);
+  color: #fff;
+}
+.seven .enterCut svg,
+.atelier header .coutureGo svg,
+.stitchGo svg {
+  width: 16px;
+  height: 16px;
+}
+.stitchGo {
+  width: 100%;
+  margin: 12px 0;
+}
+.stitchGo svg:last-child {
+  transform: none;
+}
+.dressEdit {
+  margin: 10px 0 14px;
+  padding: 0 0 14px;
+  border-bottom: 1px solid var(--line);
+  font-size: 12px;
+  min-width: 0;
+}
+.dressEdit p {
+  line-height: 1.55;
+  color: var(--muted);
+  margin: 8px 0 12px;
+}
+.dressEdit button {
+  font-size: 12px;
+  font-weight: 700;
+  min-width: 0;
+}
+.dressEdit .cutTitle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font:
+    600 28px/1.1 'Cormorant Garamond',
+    serif;
+  color: var(--ink);
+  margin: 14px 0 10px;
+}
+.cutTitle svg {
+  color: var(--brass);
+}
+.dressEdit input.cutName {
+  width: 100%;
+  padding: 8px 11px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  color: var(--ink);
+  background: var(--paper);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  min-height: 38px;
+}
+.cutLine {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+  margin: 10px 0 14px;
+}
+.cutLine.bars {
+  padding: 4px;
+  border-radius: 11px;
+  background: var(--chip);
+  flex-wrap: nowrap;
+  gap: 1px;
+}
+.cutLine button {
+  border-radius: 8px;
+  flex: 1 1 auto;
+  padding: 8px 5px;
+  background: var(--chip);
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+.cutLine svg {
+  width: 14px;
+  height: 14px;
+}
+.cutLine button:hover,
+.cutCards button:hover {
+  background: var(--soft);
+}
+.cutLine button[aria-pressed='true'] {
+  background: var(--solid);
+  color: white;
+}
+.cutCards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7px;
+  margin: 8px 0 17px;
+}
+.dressEdit .cutCards button {
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  overflow: hidden;
+  display: block;
+  min-width: 0;
+  padding: 0;
+  line-height: 1.4;
+}
+.cutCards img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.11;
+  object-fit: cover;
+  object-position: 50% 48%;
+  background: var(--chip);
+}
+.cutCards button span {
+  display: block;
+  padding: 6px 1px;
+  font-size: 11px;
+}
+.cutCards button[aria-pressed='true'] {
+  border-color: var(--solid);
+  box-shadow: 0 0 0 1px var(--solid);
+  background: var(--solid);
+  color: white;
+}
+.cutCards.ideas {
+  grid-template-columns: 1fr 1fr;
+}
+.cutCards.ideas img {
+  aspect-ratio: 0.72;
+  object-fit: cover;
+  object-position: 50% 47%;
+}
+.cutCards.ideas button span {
+  font-size: 12px;
+}
+.dressEdit .cutSelect,
+.dressEdit .cutRange span {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 9px;
+  font-size: 12px;
+  font-weight: 680;
+}
+.dressEdit .cutRange {
+  display: block;
+  margin: 11px 0;
+}
+.cutRange output {
+  font: inherit;
+  color: var(--wine);
+  font-variant-numeric: tabular-nums;
+  background: var(--chip);
+  border-radius: 6px;
+  min-width: 35px;
+  text-align: center;
+  padding: 3px 5px;
+}
+.dressEdit .cutRange input {
+  width: 100%;
+  margin: 2px 0;
+  accent-color: var(--solid);
+  cursor: ew-resize;
+}
+.dressEdit .cutSelect {
+  margin: 10px 0;
+  min-height: 35px;
+}
+.cutSelect select {
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  min-height: 36px;
+  min-width: 48%;
+  max-width: 59%;
+  border-radius: 8px;
+  padding: 6px 9px;
+  appearance: auto;
+}
+.cutDyes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+.dressEdit .dye {
+  display: grid;
+  justify-items: stretch;
+  padding: 4px;
+  gap: 0;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.dye[data-picked='true'] {
+  background: var(--soft);
+  border-color: var(--wine);
+}
+.dye button {
+  padding: 4px 0;
+}
+.dressEdit input[type='color'] {
+  height: 34px;
+  width: 100%;
+  background: transparent;
+  padding: 0;
+  border: 0;
+  border-radius: 7px;
+  cursor: pointer;
+  overflow: hidden;
+}
+.dressEdit .cutSelect input[type='color'] {
+  width: 49%;
+}
+.dressEdit input[type='color']::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+.dressEdit input[type='color']::-webkit-color-swatch {
+  border: 1px solid var(--line);
+  border-radius: 7px;
+}
+.cutSwatches {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  align-items: center;
+  gap: 4px;
+  margin: 13px 0 16px;
+}
+.cutSwatches button {
+  width: 100%;
+  aspect-ratio: 1;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+}
+.cutSwatches button[aria-pressed='true'],
+.cutSwatches button:hover {
+  outline: 1px solid var(--ink);
+  outline-offset: 2px;
+}
+.needle {
+  background: var(--chip);
+  padding: 10px 13px 4px;
+  border-radius: 12px;
+}
+.needle p {
+  margin: 1px 0 10px;
+}
+.threadGrid {
+  width: min(100%, 204px);
+  aspect-ratio: 1;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  user-select: none;
+  touch-action: none;
+  cursor: crosshair;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.dressEdit .threadGrid button {
+  border: 1px solid #ffffff2c;
+  box-shadow: inset 0 0 0 1px #0002;
+  padding: 0;
+  border-radius: 20%;
+  cursor: crosshair;
+  touch-action: none;
+}
+.needle .cutLine {
+  margin: 6px 0;
+}
+.threadGrid button:hover,
+.threadGrid button:focus-visible {
+  outline: 2px solid #eeae60;
+  outline-offset: -3px;
+}
+.expressions .behaviorPicker:not(.movementGrid) {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+@media (max-width: 1030px) {
+  .atelier header .coutureGo span {
+    display: none;
+  }
+  .atelier header .coutureGo {
+    margin-left: 5px;
+    padding: 8px;
+  }
+}
+@media (max-width: 600px) {
+  .dressEdit .cutCards:not(.ideas) img {
+    aspect-ratio: 1.6;
+  }
+  .dressEdit .cutLine.bars {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+  }
+  .atelier header .coutureGo {
+    min-height: 32px;
+    padding: 6px;
+    margin-left: 4px;
+  }
+}
+@media (max-width: 380px) {
+  .atelier header .coutureGo {
+    padding: 4px;
+  }
+  .atelier header .coutureGo svg {
+    width: 14px;
+  }
+}
+
+.dressEdit .seamChoices {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.dressEdit .seamChoices button {
+  font-size: 11px;
+  padding: 7px 2px;
+}
+@media (max-width: 1380px) {
+  .atelier .studios {
+    margin-left: 14px;
+  }
+  .atelier .studios button {
+    padding: 8px 11px;
+  }
+  .atelier .title small {
+    display: none;
+  }
+}
+@media (max-width: 1220px) {
+  .atelier .title {
+    display: none;
+  }
+  .atelier header {
+    justify-content: space-between;
+  }
+}
+@media (max-width: 785px) {
+  .atelier .studios {
+    margin-left: 0;
+  }
+  .atelier .studios button {
+    font-size: 11px;
+    padding: 6px 7px;
+  }
+}
